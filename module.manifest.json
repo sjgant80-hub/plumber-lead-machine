@@ -1,0 +1,40 @@
+{
+  "$schema": "https://sjgant80-hub.github.io/fallhub/modules/manifest.schema.json",
+  "name": "plumber-lead-machine",
+  "version": "0.3.0",
+  "publisher": "AI-Native Solutions",
+  "publisher_url": "https://www.ai-nativesolutions.com/",
+  "licence": "MIT",
+  "description": "Trades reference implementation. Pre-configured FallHub instance for a UK plumbing business. Callout scheduling, quote engine, chase cadence, cert tracking, supplier API stubs (Plumbase / Screwfix). Fork this to accelerate a trades deployment.",
+  "provides": [
+    "trades_reference_implementation",
+    "callout_scheduling",
+    "quote_engine",
+    "chase_cadence",
+    "supplier_api_stubs"
+  ],
+  "tools": [],
+  "kernel_extension": {
+    "business": {
+      "trade": "plumbing_heating",
+      "gas_safe": null,
+      "service_area": { "centre": null, "radius_miles": 15 },
+      "specialities": ["boiler_service", "emergency_repairs", "bathroom_install"],
+      "not_offered": ["commercial_kitchens", "underfloor_heating"]
+    },
+    "rates": {
+      "callout_gbp": 85,
+      "hourly_gbp": 65,
+      "emergency_multiplier": 1.5,
+      "minimum_charge_gbp": 60
+    }
+  },
+  "compatible_verticals": ["trades"],
+  "requires": ["byok_adapter@>=1.0.0", "kernel", "fallaccount@>=1.0.0"],
+  "ui_surfaces": ["hub.html", "quote.html"],
+  "mit": true,
+  "konomi_seal": "◊·κ=1",
+  "estate": true,
+  "status": "reference",
+  "canonical_ref": "trades vertical reference implementation for FallHub · fork accelerator"
+}
