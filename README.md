@@ -6,7 +6,7 @@ Pre-configured FallHub instance for a UK plumbing business. Fork this to acceler
 
 - **Publisher:** [AI-Native Solutions](https://www.ai-nativesolutions.com/)
 - **Licence:** MIT
-- **Seal:** `◊·κ=1`
+- **Seal:** ``
 - **Status:** reference implementation · fork accelerator
 
 ## What's in this fork
